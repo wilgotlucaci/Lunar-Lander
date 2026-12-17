@@ -1,0 +1,18 @@
+{
+  "testbanor": "seed 100000-100099, 100 landningar utan slump",
+  "grundversion": {
+    "medel": 205.2,
+    "std": 95.8,
+    "min": -47.1,
+    "max": 312.8,
+    "lyckade_procent": 72.0
+  },
+  "forbattrad": {
+    "medel": 260.2,
+    "std": 35.9,
+    "min": 121.8,
+    "max": 305.6,
+    "lyckade_procent": 94.0
+  },
+  "slutmodell": "förbättrad"
+}

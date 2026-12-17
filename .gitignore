@@ -1,0 +1,10 @@
+# Python-miljö och cache
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Mellanlägen under träning (stora, behövs inte i repot)
+checkpoints/
+
+# macOS
+.DS_Store
